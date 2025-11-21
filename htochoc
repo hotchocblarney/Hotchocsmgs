@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hot Chocolate Heaven</title>
+
+<style>
+    /* === Chocolate Themed Colors === */
+    :root {
+        --choc-dark: #3b1f11;
+        --choc-mid: #5a2f17;
+        --choc-light: #d7b894;
+        --cream: #fff6e8;
+        --accent: #b47b48;
+    }
+
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: var(--choc-dark);
+        color: var(--cream);
+        overflow-x: hidden;
+    }
+
+    /* HEADER / NAVBAR */
+    nav {
+        background: var(--choc-mid);
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+    nav .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: var(--choc-light);
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }
+    nav a {
+        text-decoration: none;
+        color: var(--cream);
+        font-weight: 500;
+    }
+    nav a:hover {
+        color: var(--choc-light);
+    }
+
+    /* HERO SECTION */
+    .hero {
+        padding: 100px 20px;
+        text-align: center;
+        background: linear-gradient(to bottom, #4a2615, #2f160c);
+    }
+    .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+    }
+    .hero p {
+        font-size: 1.2rem;
+        color: var(--choc-light);
+    }
+
+    .btn {
+        display: inline-block;
+        background: var(--accent);
+        padding: 12px 22px;
+        margin-top: 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    .btn:hover {
+        background: #cf9250;
+    }
+
+    /* SECTIONS */
+    .section {
+        padding: 60px 20px;
+        text-align: center;
+        max-width: 900px;
+        margin: auto;
+    }
+    h2 {
+        color: var(--choc-light);
+        margin-bottom: 10px;
+    }
+    .subtext {
+        color: var(--cream);
+        opacity: 0.8;
+        margin-bottom: 40px;
+    }
+
+    /* FEATURE CARDS */
+    .grid {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    }
+    .card {
+        background: var(--choc-mid);
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+        transition: 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    /* CONTACT FORM */
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        max-width: 420px;
+        margin: 30px auto;
+        background: var(--choc-mid);
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+    }
+    input, textarea {
+        padding: 12px;
+        border-radius: 6px;
+        border: none;
+        outline: none;
+        background: var(--cream);
+    }
+    button {
+        background: var(--accent);
+        border: none;
+        padding: 12px;
+        border-radius: 8px;
+        color: white;
+        font-size: 1rem;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #cf9250;
+    }
+
+    /* FOOTER */
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #2b1409;
+        margin-top: 40px;
+        color: var(--choc-light);
+        font-size: 0.9rem;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Hot Chocolate Heaven</div>
+    <ul>
+        <li><a href="#flavours">Flavours</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<header class="hero">
+    <h1>The Ultimate Hot Chocolate Experience</h1>
+    <p>Warm • Creamy • Comfort in every sip</p>
+    <a href="#flavours" class="btn">Explore Flavours</a>
+</header>
+
+<!-- ABOUT SECTION -->
+<section class="section" id="about">
+    <h2>Why Our Hot Chocolate?</h2>
+    <p class="subtext">Crafted with love, premium cocoa, and a passion for comfort.</p>
+
+    <div class="grid">
+        <div class="card">Rich Belgian Cocoa</div>
+        <div class="card">locally sourced Milk</div>
+        <div class="card">banging taste</div>
+    </div>
+</section>
+
+<!-- FLAVOURS SECTION -->
+<section class="section" id="flavours">
+    <h2>Our Signature styles</h2>
+    <p class="subtext">A taste for every craving.</p>
+
+    <div class="grid">
+        <div class="card">the mallow - classic cocoa with marshmallows</div>
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+    </div>
+</section>
+<!-- FOOTER -->
+<footer>
+    © <span id="year"></span> Hot Chocolate Heaven — All Rights Reserved
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
